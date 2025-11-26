@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/loan-request-form/static/css/main.da627dce.css",
-    "main.js": "/loan-request-form/static/js/main.c9c568e3.js",
-    "static/js/453.e31be451.chunk.js": "/loan-request-form/static/js/453.e31be451.chunk.js",
-    "index.html": "/loan-request-form/index.html",
-    "main.da627dce.css.map": "/loan-request-form/static/css/main.da627dce.css.map",
-    "main.c9c568e3.js.map": "/loan-request-form/static/js/main.c9c568e3.js.map",
-    "453.e31be451.chunk.js.map": "/loan-request-form/static/js/453.e31be451.chunk.js.map"
+    "main.css": "/Loan-Request-Form/static/css/main.da627dce.css",
+    "main.js": "/Loan-Request-Form/static/js/main.adc5cf82.js",
+    "static/js/453.e31be451.chunk.js": "/Loan-Request-Form/static/js/453.e31be451.chunk.js",
+    "index.html": "/Loan-Request-Form/index.html",
+    "main.da627dce.css.map": "/Loan-Request-Form/static/css/main.da627dce.css.map",
+    "main.adc5cf82.js.map": "/Loan-Request-Form/static/js/main.adc5cf82.js.map",
+    "453.e31be451.chunk.js.map": "/Loan-Request-Form/static/js/453.e31be451.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.da627dce.css",
-    "static/js/main.c9c568e3.js"
+    "static/js/main.adc5cf82.js"
   ]
 }
